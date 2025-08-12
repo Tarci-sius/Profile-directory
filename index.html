@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <title>User Profile</title>
+  </head>
+  <body>
+    <div class="controls border-2 bg-blue-400">
+      <button id="fil">Filter</button>
+      <form action="">
+        <label for="username">Search Username:</label>
+        <input class="search-bar" type="search" id="username" />
+      </form>
+      <button class="others" onclick="userData()">Dark Mood</button>
+
+      <!-- <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+        class="size-6"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+        />
+      </svg> -->
+    </div>
+
+    <div class="wrapper-container">
+      <!-- First User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              more info
+            </button>
+          </p>
+        </footer>
+      </div>
+
+      <!-- Second User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              More info
+            </button>
+          </p>
+        </footer>
+      </div>
+
+      <!-- Third User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              more info
+            </button>
+          </p>
+        </footer>
+      </div>
+
+      <!-- Fourth User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              more info
+            </button>
+          </p>
+        </footer>
+      </div>
+
+      <!-- Fifth User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              more info
+            </button>
+          </p>
+        </footer>
+      </div>
+
+      <!-- Sixth User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              more info
+            </button>
+          </p>
+        </footer>
+      </div>
+      <!--  Seventh User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              more info
+            </button>
+          </p>
+        </footer>
+      </div>
+
+      <!-- Eighth User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              More info
+            </button>
+          </p>
+        </footer>
+      </div>
+
+      <!-- Nineth User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              more info
+            </button>
+          </p>
+        </footer>
+      </div>
+
+      <!-- Tenth User Profile -->
+      <div class="container border-2 border-solid border-green-500">
+        <header class="header-wrapper text-3xl bg-blue-400">
+          <h1 class="">My Identity Card</h1>
+        </header>
+        <main class="main-wraapper">
+          <h2 class="fullName"></h2>
+          <h2 class="email"></h2>
+          <h2 class="company"></h2>
+          <h2 class="phone"></h2>
+
+          <div class="extra">
+            <p class="website"></p>
+            <p class="username"></p>
+            <p class="address"></p>
+          </div>
+        </main>
+        <footer class="bg-blue-400">
+          <p>
+            Click here for
+            <button class="extraInfo" onclick="extraDetails()">
+              more info
+            </button>
+          </p>
+        </footer>
+      </div>
+    </div>
+    <script src="./JS/script.js"></script>
+  </body>
+</html>

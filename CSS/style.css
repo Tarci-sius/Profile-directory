@@ -1,0 +1,125 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.controls {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 0.3em;
+  margin: 0 auto;
+  gap: 10px;
+}
+.wrapper-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+}
+svg {
+  display: none;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 35vh;
+  width: 96%;
+  background: linear-gradient(95deg, #8cf163, #ecec4e);
+  margin: 1em;
+  border-radius: 25px;
+}
+.header-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0;
+  padding: 0.2em;
+  border-top-left-radius: 23px;
+  border-top-right-radius: 23px;
+}
+
+footer {
+  text-align: center;
+  color: #fff;
+  margin-top: auto;
+  padding: 0;
+  border-bottom-left-radius: 23px;
+  border-bottom-right-radius: 23px;
+}
+
+button {
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  padding: 0.1em;
+  margin: 0.1em;
+  background-color: rgb(211, 245, 133);
+}
+
+button:hover {
+  background-color: #bebe10;
+}
+
+.search-bar {
+  justify-content: center;
+  align-items: center;
+  border: 1px;
+  border-radius: 15px;
+  background-color: #fff;
+}
+
+.main-wrapper {
+  min-height: 100%;
+  padding: 1em;
+  margin: 0 auto;
+}
+.main-wrapper,
+h2 {
+  padding: 0.3em;
+  margin-left: 1em;
+  font-size: 1.5rem;
+  color: rebeccapurple;
+}
+
+.extra {
+  padding: 0.3em;
+  margin-left: 1em;
+  font-size: 1.5rem;
+  color: rebeccapurple;
+}
+
+@media (max-width: 992px) {
+  .wrapper-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 auto;
+  }
+
+  svg {
+    display: none;
+  }
+  .main-wrapper {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 598px) {
+  .wrapper-container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+  }
+
+  .controls {
+    display: flex;
+    flex-direction: column;
+  }
+  /* svg {
+    display: block;
+  } */
+
+  /* .controls #fil,
+  form {
+    display: none;
+  } */
+}
